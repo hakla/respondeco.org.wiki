@@ -1,0 +1,7 @@
+Welcome to the respondeco.org wiki!
+Here we outline:
+* Discussing the organizational structure
+* Organizing issues, features, ... 
+Features require a voting?
+* Code
+*bold* /kursiv/ _underline_
